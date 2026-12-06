@@ -1,0 +1,13 @@
+{
+ "client_id": "https://vhailors.github.io/rc1d2d5-grantlogic-b.json",
+ "client_name": "Grant Logic Probe B",
+ "grant_types": [
+  "urn:ietf:params:oauth:grant-type:device_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "software_id": "rc1d2d5-grantlogic-b",
+ "software_version": "1.0.0"
+}
