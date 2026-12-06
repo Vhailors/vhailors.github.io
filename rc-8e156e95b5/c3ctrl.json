@@ -1,0 +1,20 @@
+{
+ "client_id": "https://vhailors.github.io/rc-8e156e95b5/c3ctrl.json",
+ "client_name": "rc-8e156e95b5 Research Client 2",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "https://webhook.site/7e841264-1413-44c4-9f20-29ac0486d8af?cell=c3ctrl",
+ "grant_types": [
+  "client_credentials",
+  "authorization_code",
+  "refresh_token",
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "urn:ietf:params:oauth:grant-type:token-exchange"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "redirect_uris": [
+  "https://vhailors.github.io/rc-8e156e95b5/cb.html"
+ ],
+ "scope": "mcp:access"
+}
