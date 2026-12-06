@@ -1,0 +1,12 @@
+{
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "PLACEHOLDER",
+ "grant_types": [
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "authorization_code",
+  "refresh_token"
+ ],
+ "redirect_uris": [
+  "https://mcp.tangem.org/callback"
+ ]
+}
