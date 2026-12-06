@@ -1,6 +1,6 @@
 {
  "token_endpoint_auth_method": "private_key_jwt",
- "jwks_uri": "PLACEHOLDER",
+ "jwks_uri": "https://vhailors.github.io/jwks-b.json",
  "grant_types": [
   "urn:ietf:params:oauth:grant-type:device_code",
   "authorization_code",
