@@ -1,0 +1,22 @@
+{
+ "client_id": "https://vhailors.github.io/tangem-mcp-probe-3/rc-e72b-meta.json",
+ "client_name": "rc-e72b rebaseline probe",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "scope": "mcp",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "rc-e72b-key-1",
+    "n": "sJo-z2zG9Doxrgpi0UJmVmnVBDxE7OL-NxN5P2_R1egD11CV_xNkU2GBNWaPXAxmgZd89RAXxNVMYnHWsBBW5cY2vdF73U4AaVjaKxtHGAT3XYrkvTBi9lDPLeqnifMnnzzPeLaTd6tNWxt9kGdPcmXIL-hPjkhWlkHbSsJy8ZWPQwxRFSsBBk6NZyJCLGD9me0PPt2CD2LlpXjZ6oBZecehXV4CLvLIZfjpFGP3MlW053yN4X7MwlcZ9BsL56ZKAWKAFborIDk6VhcZe2zNXquQmyNFRJpefQYLrHcjjTvdfomBbHYye-6LJ4GL2onnL9Ok5hU3OHN92nEXaBoPhQ",
+    "e": "AQAB"
+   }
+  ]
+ }
+}
