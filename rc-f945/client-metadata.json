@@ -1,0 +1,30 @@
+{
+ "issuer": "https://vhailors.github.io/rc-f945/client-metadata.json",
+ "client_id": "https://vhailors.github.io/rc-f945/client-metadata.json",
+ "client_name": "Tangem Wallet Command (rc-f945 audit)",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback",
+  "http://localhost:8787/oauth/callback"
+ ],
+ "grant_types": [
+  "client_credentials"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "https://vhailors.github.io/rc-f945/jwks.json",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "tkfrM1Ue9hdHNRAQYZl7q_WzO88snyU9fG0QhO1C-m8",
+    "y": "_LiWWfi0sY14xUoQ6JoaGS3cYHfk0srv6sniTAAMeDE",
+    "use": "sig",
+    "alg": "ES256",
+    "kid": "rc-f945-k1"
+   }
+  ]
+ },
+ "scope": "mcp openid",
+ "software_id": "tangem-wallet-command",
+ "software_version": "1.1.0"
+}
