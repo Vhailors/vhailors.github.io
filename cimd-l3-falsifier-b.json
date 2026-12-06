@@ -1,0 +1,25 @@
+{
+ "client_id": "https://vhailors.github.io/cimd-l3-falsifier-a.json",
+ "client_name": "l3-falsifier-a",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_signing_alg": "ES256",
+ "redirect_uris": [
+  "https://vhailors.github.io/cb.html"
+ ],
+ "grant_types": [
+  "client_credentials"
+ ],
+ "scope": "mcp:read",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "CEH51xGoOPSEghXOWzv0pou2xBZm-ueHX-yAT9_TmIM",
+    "y": "BPdGVNmlWrWUufcYsd_JuQq03vBVQ-d11Fp6ynO21qk",
+    "use": "sig",
+    "alg": "ES256"
+   }
+  ]
+ }
+}
