@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "redcat-cimd-1",
+   "n": "3zKzQUBNYd1rN896aSFT5WMS5aYS5YBEqBBCBqKm5US8hnjWZv2cBU6US3wpmU20rO213fcphc2QUl4j7hkGLBGRKDIAWKDrbm1IZC52M0f1iuiRfa7cIh4zhTHQmNuS1qsb_ve3oHxaLyLh7HWcHYIRmkHTkK17VONO_sRqr16ePjgIKUb9EHWwK3hwFrq0WESLX9wP90GQ5hdwkIwJPsqLFy_JzOficzox6CnPOYfi0vEG0N6TuyEwfn5Sw0ttCr9H42MlvDBBzHaTp2OoGsFiFwu1MKBaFnBVSCUs3yCyNEmUGg60geYdX_ra3SRwQKhCAZc5NigYDLrb5YyD-w",
+   "e": "AQAB"
+  }
+ ]
+}
