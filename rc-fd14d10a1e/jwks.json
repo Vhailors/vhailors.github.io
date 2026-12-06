@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "rc-fd14-key-1",
+   "n": "zUulCcw7OsF8166968UBOUBtrd-l2KveWfrdFa3Ez0S8w791bsm6d0vklF-ixi-uq6gBd6AuJvtRD559KYSY79QVRR5dBg-JFIwdTYSrTEVZbQR_Ophbmxa5yxjL4Q2VXOCUNS6C2f1HDYZWLM-U2RzcPc4cJA67fS8qejlBpje7mnhZThk9pqZC4C8BIpTWGmSZUilN5FW3ANelj_bWe_b6Czd7HHPAVn773WjKgFvnbloI8zvF8sbuVtDhsmRavz6lHTtDB51hfhFHZeOAMRs7Ia_0DZr4N5YdyBL3VIo51DjByY_dApcY2Bq_Xz95TJyrl_X4-L2p5Fgr7m5B6w",
+   "e": "AQAB"
+  }
+ ]
+}
