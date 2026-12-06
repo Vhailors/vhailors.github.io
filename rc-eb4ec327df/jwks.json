@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "rc-eb4-key-1",
+   "n": "87X8DUUgxP3JG203-7YxhHvepjcpEcsFY5XXfCokiBJpJ62Uo2EafthXHNLqsTmRuK2R--alG2Ks48wZLfGya5sGPrWFOgQpXEaU1oJ-pQbg2ogQSK4UAAqcDJ3NooPzI6LGF6HwBZ8gcDtO43L4exKifONQq3C2TclrNj18sNWhMjI-ksEyvAb090Tti96fkZgxG8cJ915-e8X7OZmVqYK4Nhi04BHaAiymx2jtETzvzdi0BcUv88zeWE_-6jqdWDQfZVPmMyz0sZ4pBsFlgsea4lPjqT6Ju68tsisqPHc9q-Q_f-HEgw42AGDFFkcy21uv8dul8xTjYCSUz8q5iQ",
+   "e": "AQAB"
+  }
+ ]
+}
