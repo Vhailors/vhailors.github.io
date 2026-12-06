@@ -1,6 +1,6 @@
 {
- "client_id": "https://vhailors.github.io/cimd-l3-falsifier-a.json",
- "client_name": "l3-falsifier-a",
+ "client_id": "https://vhailors.github.io/cimd-l3-falsifier-b.json",
+ "client_name": "l3-falsifier-b",
  "token_endpoint_auth_method": "private_key_jwt",
  "token_endpoint_auth_signing_alg": "ES256",
  "redirect_uris": [
