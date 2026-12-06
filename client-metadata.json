@@ -1,0 +1,9 @@
+{
+ "client_id": "https://vhailors.github.io/client-metadata.json",
+ "client_name": "case-rc-f9608b3105",
+ "redirect_uris": [
+  "https://mcp.tangem.org/callback"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "https://vhailors.github.io/jwks.json"
+}
