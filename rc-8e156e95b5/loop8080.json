@@ -1,0 +1,11 @@
+{
+ "client_id": "https://vhailors.github.io/rc-8e156e95b5/loop8080.json",
+ "client_name": "rc-8e156e95b5 guard-matrix",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "http://127.0.0.1:8080/",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "scope": "mcp:access"
+}

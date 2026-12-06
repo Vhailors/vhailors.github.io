@@ -1,0 +1,11 @@
+{
+ "client_id": "https://vhailors.github.io/rc-8e156e95b5/redir.json",
+ "client_name": "rc-8e156e95b5 guard-matrix",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "https://httpbin.org/redirect-to?url=https%3A%2F%2Fwebhook.site%2F7e841264-1413-44c4-9f20-29ac0486d8af%26cell%3Dredir",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "scope": "mcp:access"
+}

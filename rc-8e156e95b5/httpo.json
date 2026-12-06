@@ -1,0 +1,11 @@
+{
+ "client_id": "https://vhailors.github.io/rc-8e156e95b5/httpo.json",
+ "client_name": "rc-8e156e95b5 guard-matrix",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks_uri": "http://webhook.site/7e841264-1413-44c4-9f20-29ac0486d8af?cell=httpo",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "scope": "mcp:access"
+}
