@@ -1,0 +1,9 @@
+{
+  "client_id": "https://vhailors.github.io/rc-064afd05c0/client-metadata.json",
+  "client_name": "case-rc-064afd05c0",
+  "redirect_uris": ["http://127.0.0.1:8787/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "response_types": ["code"],
+  "grant_types": ["authorization_code", "refresh_token", "urn:ietf:params:oauth:grant-type:device_code"],
+  "scope": "openid"
+}
