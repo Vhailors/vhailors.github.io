@@ -1,0 +1,8 @@
+{
+ "client_id": "https://vhailors.github.io/rc-1c0dd6-inject/q4.json",
+ "client_name": "q4-query-append-ctrl",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback?x=1"
+ ],
+ "token_endpoint_auth_method": "none"
+}
