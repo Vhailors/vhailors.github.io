@@ -3,8 +3,8 @@
   {
    "kty": "EC",
    "crv": "P-256",
-   "x": "QBwBrYsgfVJgC8swJzgSen5M7TMZSL_LGV3c6gfofdo",
-   "y": "Gyt6OKT2QbWeLDpQyDlxw6BXJnDHdDFi5O2KJtpGGHA",
+   "x": "eenvaJXLCDA7mn6L4oIIoWz5BWOusXz_nKtB7tFPvnM",
+   "y": "y86DB7sGSm3uNjEP6tKjutF3Uf40tuHwWrJoAl8XGfw",
    "use": "sig",
    "alg": "ES256",
    "kid": "rc4e69-k1"
