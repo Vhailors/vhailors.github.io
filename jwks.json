@@ -7,15 +7,6 @@
    "n": "vAipXpgyK-xGqxu9W6ZMSZ_xv1HxJl0Y3OszQDvb0trKpHY83Zn1r268OLwWfxqdgguhQHdxEMIxDs6KAkqxDhjULjDF0BIWuaZSDbS3um4mS17L-amaXnGmNiAsrYFRYnddOIWhE__UgnT3a9HSf_HU84xvgxyQdLahaWm1xCIRj9-MTNhXLb-8TrVsXyUZnUMqvDOliEhRasd1nXxGHAYAH2us73T47VlNp1fvhRholR08y56tEGeez3eRhy5q-JUdvZhn8yfwaqDgIpktWK53z6bKI1GB5xSrV_Au4UKOpA6Ls58c-eh2GFg5A9rXEP4Jc5kFt1faZjbGIaS-fw",
    "e": "AQAB",
    "kid": "rc2"
-  },
-  {
-   "kty": "EC",
-   "crv": "P-256",
-   "x": "FaSjIrXVSAnvKMmol3vjvmnbNsLuCu27N4GySpRNLNE",
-   "y": "cb78zvzOgrug0OKc5b6_Gglrfo7OZiH5TYqL8v3KPG8",
-   "kid": "rc-246f-k3",
-   "alg": "ES256",
-   "use": "sig"
   }
  ]
 }
