@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vhailors.github.io/sus-levels/sitemap.xml
